@@ -1,0 +1,29 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  display: flex; gap: 1.2rem; align-items: flex-start;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px; padding: 1.8rem;
+  backdrop-filter: blur(12px);
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  border-color: rgba(124,58,237,0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px rgba(124,58,237,0.2);
+}
+.iconWrap { font-size: 2rem; flex-shrink: 0; }
+.title { font-size: 1rem; font-weight: 700; margin-bottom: 0.3rem; }
+.company { display: block; color: #a855f7; font-size: 0.88rem; font-weight: 600; }
+.duration {
+  display: inline-block; margin: 0.4rem 0 0.75rem;
+  background: rgba(244,114,182,0.1);
+  border: 1px solid rgba(244,114,182,0.25);
+  color: #f472b6; padding: 0.15rem 0.65rem;
+  border-radius: 50px; font-size: 0.75rem;
+}
+.desc { font-size: 0.88rem; color: #94a3b8; line-height: 1.65; }

@@ -1,0 +1,48 @@
+.timeline {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.timeline::before {
+  content: '';
+  position: absolute; left: 20px; top: 0; bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #7c3aed, #06b6d4);
+}
+.item {
+  display: flex; gap: 2rem;
+  margin-bottom: 2.5rem; position: relative;
+}
+.dot {
+  width: 42px; height: 42px; min-width: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #06b6d4);
+  box-shadow: 0 0 20px rgba(124,58,237,0.5);
+  z-index: 1; flex-shrink: 0;
+}
+.card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px; padding: 1.8rem; flex: 1;
+  backdrop-filter: blur(12px);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  border-color: rgba(124,58,237,0.4);
+  box-shadow: 0 0 40px rgba(124,58,237,0.2);
+}
+.period {
+  display: block; font-size: 0.8rem; font-weight: 600;
+  color: #06b6d4; font-family: 'JetBrains Mono', monospace;
+  margin-bottom: 0.5rem;
+}
+.title { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.3rem; }
+.sub { color: #94a3b8; font-size: 0.9rem; margin-bottom: 0.4rem; }
+.org { color: #a855f7; font-size: 0.9rem; }
+.badge {
+  display: inline-block; margin-top: 0.75rem;
+  background: rgba(6,182,212,0.1);
+  border: 1px solid rgba(6,182,212,0.3);
+  color: #06b6d4; padding: 0.2rem 0.75rem;
+  border-radius: 50px; font-size: 0.75rem; font-weight: 600;
+}

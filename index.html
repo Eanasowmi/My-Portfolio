@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sowmiya | IT Undergraduate & Developer</title>
+  <meta name="description" content="Portfolio of Sowmiya – Final-year IT undergraduate at SLIIT specializing in Frontend Development, UI/UX Design, and AI/ML." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── CANVAS BACKGROUND ─── -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ─── CURSOR ─── -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar">
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active" id="nav-hero">Home</a></li>
+      <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+      <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+      <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+      <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="section hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">👋 Hello, I'm</p>
+      <h1 class="hero-name">Sowmiya</h1>
+      <div class="hero-roles">
+        <span class="role-static">I'm a </span>
+        <span class="role-typed" id="typedText"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-tagline">Final-year IT undergraduate at SLIIT • Passionate about AI &amp; beautiful interfaces</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary" id="hero-contact-btn">Get In Touch</a>
+        <a href="#about" class="btn btn-outline" id="hero-about-btn">Learn More</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:sowmieana2712@gmail.com" class="social-icon" id="hero-email" title="Email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sowmiya2002" target="_blank" rel="noopener" class="social-icon" id="hero-linkedin" title="LinkedIn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/Eanasowmi" target="_blank" rel="noopener" class="social-icon" id="hero-github" title="GitHub" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <div class="avatar-initials">S</div>
+          <div class="avatar-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who Am I</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I am a <strong>final-year Information Technology undergraduate at SLIIT</strong> with a strong foundation in front-end development and UI/UX design.</p>
+          <p>With hands-on experience in building and testing web and mobile applications, I enjoy exploring how intelligent systems can solve real-world problems while ensuring reliable, high-quality user experiences.</p>
+          <p>I have a growing passion for <strong>Artificial Intelligence and Machine Learning</strong>, and I am eager to contribute to innovative, AI-driven projects, collaborate with like-minded professionals, and grow in a dynamic environment that challenges me to learn and apply cutting-edge technologies.</p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-icon">📍</span>
+              <span>Araly North, Vaddukoddai</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">🎓</span>
+              <span>SLIIT, 2022 – 2026</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">🌐</span>
+              <span>English · Tamil · Sinhala</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">📧</span>
+              <span>sowmieana2712@gmail.com</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats reveal">
+          <div class="stat-card" id="stat-frontend">
+            <div class="stat-number" data-target="4">0</div>
+            <div class="stat-label">Years Coding</div>
+          </div>
+          <div class="stat-card" id="stat-projects">
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+          <div class="stat-card" id="stat-tech">
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+          <div class="stat-card" id="stat-langs">
+            <div class="stat-number" data-target="3">0</div>
+            <div class="stat-label">Languages Spoken</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-categories reveal">
+
+        <div class="skill-category" id="skill-cat-frontend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🖥️</span>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="sk-html">HTML5</span>
+            <span class="skill-tag" id="sk-css">CSS3</span>
+            <span class="skill-tag" id="sk-js">JavaScript</span>
+            <span class="skill-tag" id="sk-react">React.js</span>
+            <span class="skill-tag" id="sk-angular">Angular</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-uiux">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>UI/UX Design</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="sk-figma">Figma</span>
+            <span class="skill-tag" id="sk-sketch">Sketch</span>
+            <span class="skill-tag" id="sk-adobe">Adobe Suite</span>
+            <span class="skill-tag" id="sk-responsive">Responsive Design</span>
+            <span class="skill-tag" id="sk-wireframe">Wireframing</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-mobile">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">📱</span>
+            <h3>Mobile Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="sk-flutter">Flutter</span>
+            <span class="skill-tag" id="sk-kotlin">Kotlin</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-backend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <h3>Backend & Database</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="sk-php">PHP</span>
+            <span class="skill-tag" id="sk-sql">SQL</span>
+            <span class="skill-tag" id="sk-java">Java</span>
+            <span class="skill-tag" id="sk-mern">MERN Stack</span>
+            <span class="skill-tag" id="sk-mongo">MongoDB</span>
+            <span class="skill-tag" id="sk-node">Node.js</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-aiml">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>AI / Machine Learning</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="sk-tf">TensorFlow</span>
+            <span class="skill-tag" id="sk-pytorch">PyTorch</span>
+            <span class="skill-tag" id="sk-opencv">OpenCV</span>
+            <span class="skill-tag" id="sk-sklearn">Scikit-learn</span>
+            <span class="skill-tag" id="sk-cnn">CNN Models</span>
+            <span class="skill-tag" id="sk-cv">Computer Vision</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skill-cat-other">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Other</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag" id="sk-c">C</span>
+            <span class="skill-tag" id="sk-python">Python</span>
+            <span class="skill-tag" id="sk-playwright">Playwright QA</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Edu<span class="gradient-text">cation</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal" id="edu-sliit">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-period">2022 – 2026 (Present)</span>
+            <h3 class="timeline-title">BSc (Hons) in Information Technology</h3>
+            <p class="timeline-sub">Specialized in Information Technology</p>
+            <p class="timeline-org">🏛️ Sri Lanka Institute of Information Technology (SLIIT)</p>
+            <div class="timeline-badge">University</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="edu-al">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-period">2021</span>
+            <h3 class="timeline-title">GCE Advanced Level</h3>
+            <p class="timeline-sub">Physical Science Stream</p>
+            <p class="timeline-org">🏫 Jaffna College</p>
+            <div class="timeline-badge">Secondary</div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="edu-ol">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-period">2018</span>
+            <h3 class="timeline-title">GCE Ordinary Level</h3>
+            <p class="timeline-sub"></p>
+            <p class="timeline-org">🏫 Jaffna College</p>
+            <div class="timeline-badge">Secondary</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've Done</span>
+        <h2 class="section-title">Experi<span class="gradient-text">ence</span></h2>
+      </div>
+      <div class="exp-grid">
+
+        <div class="exp-card reveal" id="exp-spj">
+          <div class="exp-icon">💼</div>
+          <div class="exp-info">
+            <h3>Software Engineer Trainee</h3>
+            <span class="exp-company">SPJ Softwares, Colombo 06</span>
+            <span class="exp-duration">6 Months</span>
+            <p>Worked with Visual Fox Pro in a professional software development environment, gaining hands-on experience in enterprise applications.</p>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" id="exp-leader">
+          <div class="exp-icon">🚀</div>
+          <div class="exp-info">
+            <h3>Project Leader</h3>
+            <span class="exp-company">Information & Web Technology</span>
+            <span class="exp-duration">Academic Project</span>
+            <p>Led a team in designing and developing an information and web technology project, managing coordination and delivery.</p>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" id="exp-yarl">
+          <div class="exp-icon">🏆</div>
+          <div class="exp-info">
+            <h3>Participant</h3>
+            <span class="exp-company">Yarl Geek Challenge 2018</span>
+            <span class="exp-duration">Competition</span>
+            <p>Participated in a prestigious tech challenge, showcasing problem-solving and innovation skills at a young age.</p>
+          </div>
+        </div>
+
+        <div class="exp-card reveal" id="exp-l4l">
+          <div class="exp-icon">📚</div>
+          <div class="exp-info">
+            <h3>Frontend Development Course</h3>
+            <span class="exp-company">L4L Institute of Computing</span>
+            <span class="exp-duration">Certification</span>
+            <p>Completed a structured frontend development course, strengthening core web development skills.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <p class="contact-intro">I'm always open to exciting opportunities, collaborations, or just a good tech conversation. Feel free to reach out!</p>
+          <div class="contact-links">
+            <a href="mailto:sowmieana2712@gmail.com" class="contact-link-card" id="contact-email-card">
+              <span class="contact-link-icon">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>sowmieana2712@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/sowmiya2002" target="_blank" rel="noopener" class="contact-link-card" id="contact-linkedin-card">
+              <span class="contact-link-icon">💼</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/sowmiya2002</span>
+              </div>
+            </a>
+            <div class="contact-link-card" id="contact-location-card">
+              <span class="contact-link-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>Araly North, Vaddukoddai, Sri Lanka</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" name="name" placeholder="" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" id="form-email" name="email" placeholder="" required />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" name="subject" placeholder="Opportunity / Collaboration / Hello" />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Tell me what's on your mind..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="form-submit-btn">
+            <span id="btn-text">Send Message 🚀</span>
+          </button>
+          <p class="form-note" id="form-note"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <p>Designed &amp; Built with ❤️ by <strong>Sowmiya</strong> · 2026</p>
+    <p class="footer-sub">Final-year IT Undergraduate @ SLIIT</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
